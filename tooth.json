@@ -8,7 +8,8 @@
         "description": "A mod that adds a rank (privilege) system to the game.",
         "tags": [
             "platform:levilamina",
-            "type:mod"
+            "type:mod",
+            "management"
         ]
     },
     "variants": [
